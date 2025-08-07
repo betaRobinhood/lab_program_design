@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy package &apos;com.example.share&apos; to &apos;lab4_Rest/src/main/java&apos;&#x0A;- Original project: &apos;lab4_prototype&apos;&#x0A;- Destination element: &apos;lab4_Rest/src/main/java&apos;&#x0A;- Original element: &apos;lab4_prototype/src/main/java/com.example.share&apos;" description="Copy package" destination="=lab4_Rest/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.example.share" flags="589830" fragments="1" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyPackages" stamp="1752650959847" version="1.0"/>
+</session>

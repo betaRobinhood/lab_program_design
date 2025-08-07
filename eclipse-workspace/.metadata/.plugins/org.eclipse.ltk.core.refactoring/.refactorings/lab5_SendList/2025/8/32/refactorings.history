@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy package &apos;com.example.model&apos; to &apos;lab06_autowired/src/main/java&apos;&#x0A;- Original project: &apos;lab5_SendList&apos;&#x0A;- Destination element: &apos;lab06_autowired/src/main/java&apos;&#x0A;- Original element: &apos;lab5_SendList/src/main/java/com.example.model&apos;" description="Copy package" destination="=lab06_autowired/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.example.model" flags="589830" fragments="1" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyPackages" stamp="1754462389837" version="1.0"/>
+</session>
